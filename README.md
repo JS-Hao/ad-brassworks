@@ -9,7 +9,13 @@
 
 晚报链接可收盘后一起发，用来写次日默认动作。
 
-每次新对话都会当第一次见面，所以记忆只放仓库里：持仓、纪律、建议记忆、日记。不另做聊天记忆模块。
+新开一场对话没有这次的聊天记忆。打开本仓库后任选一种方式即可：
+
+- 直接发春鸭链接或持仓/复盘截图（Agent 应自动匹配 skill `chunya-journal`）
+- 输入 `/chunya-journal` 再发链接
+- 把该 skill 开成 Custom Mode，整场对话都带着
+
+流程见 `.cursor/skills/chunya-journal/SKILL.md`。
 
 - [当前持仓](chunya/portfolio.md)
 - [纪律](chunya/rules.md)
