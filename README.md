@@ -6,5 +6,6 @@
 
 - [当前持仓](chunya/portfolio.md)
 - [纪律](chunya/rules.md)
+- [成交记录](chunya/trades.md)（[csv](chunya/trades.csv)）
 - [日记模板](chunya/journal/_template.md)
-- [2026-09-04 初始日记](chunya/journal/2026-09-04.md)
+- [2026-09-04 日记](chunya/journal/2026-09-04.md)
